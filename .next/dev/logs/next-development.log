@@ -1,0 +1,92 @@
+[00:00:02.430] Server  LOG      ✓ Ready in 1515ms
+[00:00:17.753] Server  LOG      ○ Compiling / ...
+[00:00:20.131] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:21.098] Server  ERROR   (node:16460) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[00:00:21.134] Browser LOG     [v0] Dashboard - Token from localStorage: exists
+[00:00:21.134] Browser LOG     [v0] Dashboard - Fetching tasks from: /api/v1/tasks
+[00:00:21.134] Browser LOG     [v0] Dashboard - Token being sent: Present
+[00:00:21.134] Browser LOG     [v0] Dashboard - Token from localStorage: exists
+[00:00:21.134] Browser LOG     [v0] Dashboard - Fetching tasks from: /api/v1/tasks
+[00:00:21.135] Browser LOG     [v0] Dashboard - Token being sent: Present
+[00:00:21.461] Browser LOG     [v0] Dashboard - Fetch response status: 500
+[00:00:21.461] Browser LOG     [v0] Dashboard - Fetch response headers: {}
+[00:00:21.461] Browser LOG     [v0] Dashboard - Fetch response data: {"message":"value \"1764063071519\" is out of range for type integer","success":false}
+[00:00:21.461] Browser LOG     [v0] Dashboard - API returned success: false, redirecting to login
+[00:00:21.461] Browser LOG     [v0] Dashboard - API error message: value "1764063071519" is out of range for type integer
+[00:00:21.461] Browser LOG     [v0] Dashboard - Fetch response status: 500
+[00:00:21.461] Browser LOG     [v0] Dashboard - Fetch response headers: {}
+[00:00:21.461] Browser LOG     [v0] Dashboard - Fetch response data: {"message":"value \"1764063071519\" is out of range for type integer","success":false}
+[00:00:21.461] Browser LOG     [v0] Dashboard - API returned success: false, redirecting to login
+[00:00:21.461] Browser LOG     [v0] Dashboard - API error message: value "1764063071519" is out of range for type integer
+[00:00:28.476] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:28.787] Browser LOG     [v0] Dashboard - Token from localStorage: exists
+[00:00:28.787] Browser LOG     [v0] Dashboard - Fetching tasks from: /api/v1/tasks
+[00:00:28.788] Browser LOG     [v0] Dashboard - Token being sent: Present
+[00:00:28.788] Browser LOG     [v0] Dashboard - Token from localStorage: exists
+[00:00:28.788] Browser LOG     [v0] Dashboard - Fetching tasks from: /api/v1/tasks
+[00:00:28.788] Browser LOG     [v0] Dashboard - Token being sent: Present
+[00:00:28.788] Browser LOG     [v0] Dashboard - Fetch response status: 500
+[00:00:28.788] Browser LOG     [v0] Dashboard - Fetch response headers: {}
+[00:00:28.788] Browser LOG     [v0] Dashboard - Fetch response data: {"message":"value \"1764063071519\" is out of range for type integer","success":false}
+[00:00:28.788] Browser LOG     [v0] Dashboard - API returned success: false, redirecting to login
+[00:00:28.788] Browser LOG     [v0] Dashboard - API error message: value "1764063071519" is out of range for type integer
+[00:00:28.906] Browser LOG     [v0] Dashboard - Fetch response status: 500
+[00:00:28.906] Browser LOG     [v0] Dashboard - Fetch response headers: {}
+[00:00:28.906] Browser LOG     [v0] Dashboard - Fetch response data: {"message":"value \"1764063071519\" is out of range for type integer","success":false}
+[00:00:28.906] Browser LOG     [v0] Dashboard - API returned success: false, redirecting to login
+[00:00:28.906] Browser LOG     [v0] Dashboard - API error message: value "1764063071519" is out of range for type integer
+[00:01:01.817] Browser LOG     [Register] Storing token: Token received
+[00:01:01.818] Browser LOG     [Register] Token stored in localStorage: Success
+[00:01:01.818] Browser LOG     [v0] Dashboard - Token from localStorage: exists
+[00:01:01.818] Browser LOG     [v0] Dashboard - Fetching tasks from: /api/v1/tasks
+[00:01:01.818] Browser LOG     [v0] Dashboard - Token being sent: Present
+[00:01:01.818] Browser LOG     [v0] Dashboard - Token from localStorage: exists
+[00:01:01.818] Browser LOG     [v0] Dashboard - Fetching tasks from: /api/v1/tasks
+[00:01:01.818] Browser LOG     [v0] Dashboard - Token being sent: Present
+[00:01:01.931] Browser LOG     [v0] Dashboard - Fetch response status: 500
+[00:01:01.931] Browser LOG     [v0] Dashboard - Fetch response headers: {}
+[00:01:01.931] Browser LOG     [v0] Dashboard - Fetch response data: {"message":"value \"1764063811320\" is out of range for type integer","success":false}
+[00:01:01.931] Browser LOG     [v0] Dashboard - API returned success: false, redirecting to login
+[00:01:01.931] Browser LOG     [v0] Dashboard - API error message: value "1764063811320" is out of range for type integer
+[00:01:02.051] Browser LOG     [v0] Dashboard - Fetch response status: 500
+[00:01:02.051] Browser LOG     [v0] Dashboard - Fetch response headers: {}
+[00:01:02.051] Browser LOG     [v0] Dashboard - Fetch response data: {"message":"value \"1764063811320\" is out of range for type integer","success":false}
+[00:01:02.051] Browser LOG     [v0] Dashboard - API returned success: false, redirecting to login
+[00:01:02.051] Browser LOG     [v0] Dashboard - API error message: value "1764063811320" is out of range for type integer
+[00:01:13.067] Browser LOG     [Login] Storing token: Token received
+[00:01:13.067] Browser LOG     [Login] Token stored in localStorage: Success
+[00:01:13.067] Browser LOG     [v0] Dashboard - Token from localStorage: exists
+[00:01:13.067] Browser LOG     [v0] Dashboard - Fetching tasks from: /api/v1/tasks
+[00:01:13.067] Browser LOG     [v0] Dashboard - Token being sent: Present
+[00:01:13.067] Browser LOG     [v0] Dashboard - Token from localStorage: exists
+[00:01:13.067] Browser LOG     [v0] Dashboard - Fetching tasks from: /api/v1/tasks
+[00:01:13.067] Browser LOG     [v0] Dashboard - Token being sent: Present
+[00:01:13.067] Browser LOG     [v0] Dashboard - Fetch response status: 500
+[00:01:13.067] Browser LOG     [v0] Dashboard - Fetch response headers: {}
+[00:01:13.067] Browser LOG     [v0] Dashboard - Fetch response data: {"message":"value \"1764063822369\" is out of range for type integer","success":false}
+[00:01:13.067] Browser LOG     [v0] Dashboard - API returned success: false, redirecting to login
+[00:01:13.067] Browser LOG     [v0] Dashboard - API error message: value "1764063822369" is out of range for type integer
+[00:01:13.067] Browser LOG     [v0] Dashboard - Fetch response status: 500
+[00:01:13.067] Browser LOG     [v0] Dashboard - Fetch response headers: {}
+[00:01:13.067] Browser LOG     [v0] Dashboard - Fetch response data: {"message":"value \"1764063822369\" is out of range for type integer","success":false}
+[00:01:13.067] Browser LOG     [v0] Dashboard - API returned success: false, redirecting to login
+[00:01:13.067] Browser LOG     [v0] Dashboard - API error message: value "1764063822369" is out of range for type integer
+[00:01:20.583] Browser LOG     [Login] Storing token: Token received
+[00:01:20.584] Browser LOG     [Login] Token stored in localStorage: Success
+[00:01:20.584] Browser LOG     [v0] Dashboard - Token from localStorage: exists
+[00:01:20.584] Browser LOG     [v0] Dashboard - Fetching tasks from: /api/v1/tasks
+[00:01:20.584] Browser LOG     [v0] Dashboard - Token being sent: Present
+[00:01:20.584] Browser LOG     [v0] Dashboard - Token from localStorage: exists
+[00:01:20.584] Browser LOG     [v0] Dashboard - Fetching tasks from: /api/v1/tasks
+[00:01:20.584] Browser LOG     [v0] Dashboard - Token being sent: Present
+[00:01:20.584] Browser LOG     [v0] Dashboard - Fetch response status: 500
+[00:01:20.584] Browser LOG     [v0] Dashboard - Fetch response headers: {}
+[00:01:20.584] Browser LOG     [v0] Dashboard - Fetch response data: {"message":"value \"1764063829935\" is out of range for type integer","success":false}
+[00:01:20.584] Browser LOG     [v0] Dashboard - API returned success: false, redirecting to login
+[00:01:20.584] Browser LOG     [v0] Dashboard - API error message: value "1764063829935" is out of range for type integer
+[00:01:20.584] Browser LOG     [v0] Dashboard - Fetch response status: 500
+[00:01:20.584] Browser LOG     [v0] Dashboard - Fetch response headers: {}
+[00:01:20.584] Browser LOG     [v0] Dashboard - Fetch response data: {"message":"value \"1764063829935\" is out of range for type integer","success":false}
+[00:01:20.584] Browser LOG     [v0] Dashboard - API returned success: false, redirecting to login
+[00:01:20.584] Browser LOG     [v0] Dashboard - API error message: value "1764063829935" is out of range for type integer
